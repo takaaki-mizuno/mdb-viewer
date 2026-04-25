@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/icon.png" alt="MDB Viewer" width="128">
+</p>
+
+<p align="center">
+  <a href="https://github.com/takaaki-mizuno/mdb-viewer/releases/latest">
+    <img src="https://img.shields.io/github/v/release/takaaki-mizuno/mdb-viewer?display_name=tag&sort=semver" alt="Latest release">
+  </a>
+</p>
+
 # MDB Viewer
 
 > 🇯🇵 [日本語の方はこちら](#mdb-viewer-日本語)
