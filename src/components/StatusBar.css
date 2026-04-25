@@ -1,0 +1,23 @@
+.status-bar {
+  height: 28px;
+  background: #007acc;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  font-size: 12px;
+  user-select: none;
+  grid-column: 1 / -1;
+}
+
+.status-bar-left {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status-bar-right {
+  flex-shrink: 0;
+  margin-left: 16px;
+}

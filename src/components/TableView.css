@@ -1,0 +1,186 @@
+.table-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.table-view-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  border-bottom: 1px solid #2d2d44;
+  user-select: none;
+}
+
+.table-view-header h2 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  color: #e0e0e0;
+}
+
+.table-view-count {
+  font-size: 12px;
+  font-weight: 400;
+  color: #7ee787;
+  margin-left: 10px;
+}
+
+.table-view-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.table-view-btn {
+  padding: 4px 12px;
+  font-size: 12px;
+  color: #e0e0e0;
+  background: #2d2d44;
+  border: 1px solid #3d3d54;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.table-view-btn:hover {
+  background: #3d3d54;
+}
+
+.table-view-grid {
+  flex: 1;
+}
+
+.table-view-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: #8a8aa0;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ── Header Grid ── */
+.tv-header-grid {
+  background: #2d2d44;
+  border-bottom: 2px solid #3d3d54;
+  overflow: hidden !important;
+}
+
+.tv-header-grid .ReactVirtualized__Grid__innerScrollContainer {
+  overflow: hidden !important;
+}
+
+.tv-header-cell {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e0e0e0;
+  box-sizing: border-box;
+  border-right: 1px solid #3d3d54;
+  cursor: pointer;
+}
+
+.tv-header-cell:hover {
+  background: #3d3d54;
+}
+
+.tv-header-cell-sorted {
+  background: #2d4a3e;
+}
+
+.tv-header-cell-sorted:hover {
+  background: #365a4a;
+}
+
+.tv-sort-indicator {
+  margin-left: 6px;
+  margin-right: 4px;
+  font-size: 10px;
+  color: #7ee787;
+  flex-shrink: 0;
+}
+
+.tv-header-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+/* ── Resize Handle ── */
+.tv-resize-handle {
+  position: absolute;
+  top: 0;
+  right: -3px;
+  width: 7px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 1;
+}
+
+.tv-resize-handle:hover,
+.tv-resize-handle:active {
+  background: rgba(0, 122, 204, 0.5);
+}
+
+/* ── Body Grid ── */
+.tv-body-grid {
+  outline: none;
+}
+
+/* 縦スクロールバー: 表示、横スクロールバー: 非表示 */
+.tv-body-grid::-webkit-scrollbar {
+  width: 8px;
+  height: 0;
+}
+
+.tv-body-grid::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+.tv-body-grid::-webkit-scrollbar-thumb {
+  background: #3d3d54;
+  border-radius: 4px;
+}
+
+.tv-body-grid::-webkit-scrollbar-thumb:hover {
+  background: #505070;
+}
+
+.tv-body-cell {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  font-size: 13px;
+  color: #ccc;
+  box-sizing: border-box;
+  border-right: 1px solid #2a2a3e;
+  border-bottom: 1px solid #2a2a3e;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.tv-body-cell span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tv-row-even {
+  background: #1e1e2e;
+}
+
+.tv-row-odd {
+  background: #1a1a2e;
+}
+
+.tv-body-cell:hover {
+  background: #2a2a3e;
+}

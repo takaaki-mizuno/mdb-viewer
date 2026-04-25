@@ -1,0 +1,94 @@
+{
+  "name": "mdb-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "./",
+  "main": "public/electron.js",
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^13.5.0",
+    "mdb-reader": "^3.1.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-scripts": "5.0.1",
+    "react-virtualized": "^9.22.5",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "electron-dev": "concurrently \"cross-env BROWSER=none PORT=13000 react-scripts start\" \"wait-on http://localhost:13000 && electron .\"",
+    "electron-build": "react-scripts build && electron-builder --mac",
+    "electron-build:win": "react-scripts build && electron-builder --win",
+    "electron-build:linux": "react-scripts build && electron-builder --linux",
+    "release": "react-scripts build && electron-builder --mac --publish always",
+    "release:win": "react-scripts build && electron-builder --win --publish always",
+    "release:linux": "react-scripts build && electron-builder --linux --publish always"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^40.2.1",
+    "electron-builder": "^26.7.0",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "com.mdb-viewer.app",
+    "productName": "MDB Viewer",
+    "publish": {
+      "provider": "github",
+      "owner": "takaaki-mizuno",
+      "repo": "mdb-viewer"
+    },
+    "files": [
+      "build/**/*",
+      "assets/**/*",
+      "public/electron.js",
+      "public/preload.js",
+      "node_modules/**/*"
+    ],
+    "mac": {
+      "icon": "assets/icon.icns"
+    },
+    "win": {
+      "icon": "assets/icon.ico"
+    },
+    "linux": {
+      "icon": "assets/icon.png"
+    },
+    "fileAssociations": [
+      {
+        "ext": "mdb",
+        "name": "Microsoft Access Database",
+        "role": "Viewer"
+      },
+      {
+        "ext": "accdb",
+        "name": "Microsoft Access Database",
+        "role": "Viewer"
+      }
+    ]
+  }
+}

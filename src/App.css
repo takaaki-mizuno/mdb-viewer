@@ -1,0 +1,52 @@
+.app {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr auto;
+  height: 100vh;
+  background: #1a1a2e;
+  color: #e0e0e0;
+}
+
+.app.has-sidebar {
+  grid-template-columns: auto 1fr;
+}
+
+.main-content {
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(26, 26, 46, 0.8);
+  color: #e0e0e0;
+  font-size: 14px;
+  z-index: 10;
+}
+
+.error-message {
+  padding: 8px 16px;
+  background: #5c1a1a;
+  color: #ff9a9a;
+  font-size: 13px;
+  border-bottom: 1px solid #7a2a2a;
+}
+
+.no-table-selected {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #666;
+  font-size: 14px;
+  user-select: none;
+}
